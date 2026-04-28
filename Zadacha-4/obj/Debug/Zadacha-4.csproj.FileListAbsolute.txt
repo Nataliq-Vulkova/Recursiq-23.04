@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\bin\Debug\Zadacha-4.exe.config
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\bin\Debug\Zadacha-4.exe
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\bin\Debug\Zadacha-4.pdb
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\obj\Debug\Zadacha-4.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\obj\Debug\Zadacha-4.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\obj\Debug\Zadacha-4.exe
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Zadacha-4\obj\Debug\Zadacha-4.pdb

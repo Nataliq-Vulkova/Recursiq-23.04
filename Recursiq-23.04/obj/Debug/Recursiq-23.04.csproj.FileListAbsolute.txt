@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\bin\Debug\Recursiq-23.04.exe.config
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\bin\Debug\Recursiq-23.04.exe
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\bin\Debug\Recursiq-23.04.pdb
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\obj\Debug\Recursiq-23.04.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\obj\Debug\Recursiq-23.04.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\obj\Debug\Recursiq-23.04.exe
+C:\Users\Admin\Desktop\10a programirane\Recursiq-23.04\Recursiq-23.04\obj\Debug\Recursiq-23.04.pdb
